@@ -1,18 +1,9 @@
 # init-project
 
-Create n projects with the same structure, with the of the program **initp**
+Create duplicate of a existing project.
 
-*Example:*
-`initp stud-group --type web`
+## Programming langauge
+C++
 
-```
-how many projects will you which to create 3
-stud-group00
-stud-group01
-stud-group02
-were created
-in each you have index.html, scripts/main.js, css/main.css
-```
-
-**NOTE:** This program will be implemented in **linux**.
+**NOTE:** This project will stay for long time empty.
 
