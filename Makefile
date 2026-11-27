@@ -26,3 +26,4 @@ $(TEST_BUILDS) $(PCH_DIRS) $(OBJ_DIRS):
 .PHONY: clean
 clean:
 	rm -rf build/
+# EOF
