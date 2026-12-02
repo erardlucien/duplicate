@@ -1,8 +1,8 @@
-# init-project
+# duplicate 
 
 Create duplicate of a existing project.
 
-## Programming langauge
+## Programming language 
 C++
 
 **NOTE:** This project will stay for long time empty.
