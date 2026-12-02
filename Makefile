@@ -2,7 +2,7 @@
 
 DIRS := app/ tests/
 APP_DIRS := 	dupl/ main/
-TEST_APP_DIRS := dupl/
+TEST_APP_DIRS := $(filter-out, main/, $(APP_DIRS))
 TEST_SUBDIRS := dupl/ main/ asserts/
 BUILDDIR := build/
 OBJDIR := $(BUILDDIR)obj/
